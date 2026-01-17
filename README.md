@@ -11,7 +11,7 @@
   <a href="https://opensource.org/licenses/MIT">
     <img src="https://img.shields.io/badge/License-MIT-red.svg" alt="License MIT">
   </a>
-  <a href="https://github.com/DeveloperPaul123/MHWDatabase/stargazers">
+  <a href="https://github.com/ptsouchlos/MHWDatabase/stargazers">
     <img src="https://img.shields.io/badge/Say%20Thanks-👍-1EAEDB.svg" alt="Say thanks">
   </a>
   <a href="https://discord.gg/yNQ9dW4">
@@ -53,12 +53,12 @@ The analysis will create 3 files:
 
 ## Author
 
-| [<img src="https://avatars0.githubusercontent.com/u/6591180?s=460&v=4" width="100"><br><sub>@DeveloperPaul123</sub>](https://github.com/DeveloperPaul123) |
+| [<img src="https://avatars0.githubusercontent.com/u/6591180?s=460&v=4" width="100"><br><sub>@ptsouchlos</sub>](https://github.com/ptsouchlos) |
 |:----:|
 
 ### Issues
 
-Found a :bug:? File an [issue](https://github.com/DeveloperPaul123/lyric-analysis/issues), just be sure there isn't one already open that address the issue you found. Have an idea? Feel free to file an issue documenting what you'd like to see. The more detail the better!
+Found a :bug:? File an [issue](https://github.com/ptsouchlos/lyric-analysis/issues), just be sure there isn't one already open that address the issue you found. Have an idea? Feel free to file an issue documenting what you'd like to see. The more detail the better!
 
 ## License
 
